@@ -1,0 +1,6 @@
+@VoteAnonWithAI_HostAddress = http://localhost:5199
+
+GET {{VoteAnonWithAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

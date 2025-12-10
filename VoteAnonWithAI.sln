@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoteAnonWithAI.Api", "VoteAnonWithAI\VoteAnonWithAI.Api.csproj", "{B7E5B488-6EA0-480A-BF8F-E2B2BB3917B3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03 API", "03 API", "{C1E70020-134E-46BE-9737-376F67A7764D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "00 Database", "00 Database", "{62C5E41A-4026-4EC1-A655-2C9473BC5B91}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "VoteAnonWithAI.DataBase", "VoteAnonWithAI.DataBase\VoteAnonWithAI.DataBase.sqlproj", "{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01 Domain", "01 Domain", "{093D0203-3ED2-49D8-A7FC-BEF8AC005FB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoteAnonWithAI.Domain", "VoteAnonWithAI.Domain\VoteAnonWithAI.Domain.csproj", "{16544B89-7A3E-462E-BA01-993C8DF5899C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "90 Tools", "90 Tools", "{07512163-8815-46CC-B818-F0EBE38CC54B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AI Files", "AI Files", "{039CEA60-53CE-4406-9EFF-4D3580223ADE}"
+	ProjectSection(SolutionItems) = preProject
+		Tools\AI files\poll_system_sql.sql = Tools\AI files\poll_system_sql.sql
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7E5B488-6EA0-480A-BF8F-E2B2BB3917B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E5B488-6EA0-480A-BF8F-E2B2BB3917B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E5B488-6EA0-480A-BF8F-E2B2BB3917B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E5B488-6EA0-480A-BF8F-E2B2BB3917B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{16544B89-7A3E-462E-BA01-993C8DF5899C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16544B89-7A3E-462E-BA01-993C8DF5899C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16544B89-7A3E-462E-BA01-993C8DF5899C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16544B89-7A3E-462E-BA01-993C8DF5899C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B7E5B488-6EA0-480A-BF8F-E2B2BB3917B3} = {C1E70020-134E-46BE-9737-376F67A7764D}
+		{159F6119-4C4B-42D3-BF52-96FB25B4C8FF} = {62C5E41A-4026-4EC1-A655-2C9473BC5B91}
+		{16544B89-7A3E-462E-BA01-993C8DF5899C} = {093D0203-3ED2-49D8-A7FC-BEF8AC005FB9}
+		{039CEA60-53CE-4406-9EFF-4D3580223ADE} = {07512163-8815-46CC-B818-F0EBE38CC54B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54AE6A00-7EDC-4FA1-BF4F-560D54E1CCA0}
+	EndGlobalSection
+EndGlobal
